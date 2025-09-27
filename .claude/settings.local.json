@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.\\\\ml_env\\\\Scripts\\\\pip.exe install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
